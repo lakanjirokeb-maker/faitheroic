@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faith Heroic Generation - Empowering the Future</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(120deg, #6a11cb, #2575fc);
+      color: #fff;
+      overflow-x: hidden;
+      animation: fadeIn 2s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    header {
+      text-align: center;
+      padding: 20px 0;
+      background: rgba(0, 0, 0, 0.3);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(10px);
+    }
+
+    marquee {
+      color: #fff;
+      font-weight: bold;
+      font-size: 16px;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 8px 0;
+      border-top: 1px solid rgba(255,255,255,0.2);
+      border-bottom: 1px solid rgba(255,255,255,0.2);
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      0% { text-shadow: 0 0 5px #fff; }
+      100% { text-shadow: 0 0 20px #00ffcc; }
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+      animation: heroIn 2s ease-out;
+    }
+
+    @keyframes heroIn {
+      from { opacity: 0; transform: translateY(-50px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero h1 {
+      font-size: 3em;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      background: linear-gradient(90deg, #ffd700, #00ffcc);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: pulse 3s infinite alternate;
+    }
+
+    @keyframes pulse {
+      from { text-shadow: 0 0 10px #fff; }
+      to { text-shadow: 0 0 25px #ffd700; }
+    }
+
+    .hero p {
+      font-size: 1.2em;
+      max-width: 600px;
+      margin: 20px auto;
+      line-height: 1.6;
+    }
+
+    .hero button {
+      background: #00ffcc;
+      color: #000;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 25px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    .hero button:hover {
+      background: #ffd700;
+      transform: scale(1.05);
+      box-shadow: 0 0 15px #fff;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+      animation: fadeUp 2s ease-in;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    section h2 {
+      color: #ffd700;
+      font-size: 2em;
+      margin-bottom: 20px;
+    }
+
+    section p {
+      max-width: 800px;
+      margin: 0 auto;
+      font-size: 1em;
+      line-height: 1.7;
+    }
+
+    .services {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .service-card {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      width: 280px;
+      padding: 20px;
+      transition: 0.4s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-10px);
+      background: rgba(255, 255, 255, 0.2);
+      box-shadow: 0 0 20px rgba(255,255,255,0.1);
+    }
+
+    .service-card h3 {
+      color: #00ffcc;
+      margin-bottom: 10px;
+    }
+
+    .contact-links {
+      margin-top: 30px;
+    }
+
+    .contact-links a {
+      color: #fff;
+      margin: 0 15px;
+      font-size: 18px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .contact-links a:hover {
+      color: #00ffcc;
+      text-shadow: 0 0 10px #fff;
+    }
+
+    footer {
+      margin-top: 60px;
+      background: rgba(0, 0, 0, 0.4);
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    footer a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: #00ffcc;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <marquee>Welcome to Faith Heroic Generation — Empowering the Youth, Building the Future!</marquee>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="team.html">Team</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <h1>Faith Heroic Generation</h1>
+    <p>Raising visionary leaders, empowering young minds, and building a future shaped by purpose, creativity, and faith.</p>
+    <button onclick="window.location.href='about.html'">Learn More</button>
+  </div>
+
+  <!-- Mission Section -->
+  <section>
+    <h2>Our Mission</h2>
+    <p>
+      To inspire and equip the next generation of leaders with the spiritual, mental, and digital tools needed to thrive.  
+      Through mentorship, training, and innovation, Faith Heroic Generation is transforming lives one dream at a time.
+    </p>
+  </section>
+
+  <!-- Vision Section -->
+  <section>
+    <h2>Our Vision</h2>
+    <p>
+      To see a world where young people live with purpose, financial independence, and a heroic faith that drives them to make meaningful change in their communities.
+    </p>
+  </section>
+
+  <!-- Services Overview -->
+  <section>
+    <h2>What We Offer</h2>
+    <div class="services">
+      <div class="service-card">
+        <h3>Youth Empowerment</h3>
+        <p>We provide mentorship and growth opportunities to help young people discover their potential and lead impactful lives.</p>
+      </div>
+
+      <div class="service-card">
+        <h3>Network Marketing</h3>
+        <p>We train individuals to build sustainable income streams through ethical, strategic business networking.</p>
+      </div>
+
+      <div class="service-card">
+        <h3>Digital Skills Training</h3>
+        <p>From web design to animation, we help you learn in-demand skills to excel in the digital economy.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section>
+    <h2>Get in Touch</h2>
+    <p>
+      Have questions or want to partner with us? We’re always ready to connect.  
+      Reach us directly through our platforms below.
+    </p>
+
+    <div class="contact-links">
+      <a href="https://wa.link/gvv3vd">💬 WhatsApp</a>
+      <a href="https://www.fiverr.com/s/DBN1R6D">💼 Fiverr</a>
+      <a href="https://facebook.com">📘 Facebook</a>
+      <a href="mailto:faithheroicgeneration@gmail.com">📧 Email</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Faith Heroic Generation | Empowering Lives with Faith and Innovation</p>
+  </footer>
+</body>
+</html>

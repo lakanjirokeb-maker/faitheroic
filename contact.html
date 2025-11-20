@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Faith Heroic Generation</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(120deg, #6a11cb, #2575fc);
+      color: #fff;
+      animation: fadeIn 2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    header {
+      text-align: center;
+      padding: 20px 0;
+      background: rgba(0, 0, 0, 0.3);
+    }
+
+    marquee {
+      color: #fff;
+      font-weight: bold;
+      font-size: 16px;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 8px 0;
+      border-top: 1px solid rgba(255,255,255,0.2);
+      border-bottom: 1px solid rgba(255,255,255,0.2);
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      0% { text-shadow: 0 0 5px #fff; }
+      100% { text-shadow: 0 0 15px #00ffcc; }
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    .container {
+      width: 85%;
+      margin: 40px auto;
+      max-width: 800px;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(255,255,255,0.1);
+      animation: slideUp 1.5s ease;
+    }
+
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      text-align: center;
+      color: #ffd700;
+      margin-bottom: 15px;
+      letter-spacing: 2px;
+    }
+
+    p {
+      text-align: center;
+      font-size: 1em;
+      line-height: 1.5;
+      margin-bottom: 30px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input, textarea {
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    input:focus, textarea:focus {
+      background: rgba(255,255,255,0.2);
+      color: #fff;
+      box-shadow: 0 0 10px rgba(255,255,255,0.4);
+    }
+
+    button {
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background: #00ffcc;
+      color: #000;
+      font-weight: bold;
+      font-size: 16px;
+      cursor: pointer;
+      transition: all 0.4s ease;
+    }
+
+    button:hover {
+      background: #ffd700;
+      transform: scale(1.05);
+      box-shadow: 0 0 10px #fff;
+    }
+
+    .contact-links {
+      margin-top: 30px;
+      text-align: center;
+    }
+
+    .contact-links a {
+      color: #fff;
+      margin: 0 15px;
+      font-size: 18px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .contact-links a:hover {
+      color: #00ffcc;
+      text-shadow: 0 0 10px #fff;
+    }
+
+    iframe {
+      border: none;
+      border-radius: 10px;
+      width: 100%;
+      height: 250px;
+      margin-top: 30px;
+    }
+
+    footer {
+      margin-top: 50px;
+      text-align: center;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.4);
+      font-size: 14px;
+    }
+
+    footer a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    footer a:hover {
+      color: #00ffcc;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <marquee>We’d love to hear from you — Let’s build something amazing together!</marquee>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="team.html">Team</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h1>Contact Us</h1>
+    <p>
+      At <strong>Faith Heroic Generation</strong>, we believe in connecting with every soul that shares our vision.  
+      Whether you want to collaborate, learn, or support our cause — we’re just a message away.
+    </p>
+
+    <form>
+      <input type="text" placeholder="Your Full Name" required>
+      <input type="email" placeholder="Your Email Address" required>
+      <input type="tel" placeholder="Phone Number (optional)">
+      <textarea rows="5" placeholder="Write your message here..." required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+    <div class="contact-links">
+      <h3>Connect With Us:</h3>
+      <a href="https://wa.link/gvv3vd">💬 WhatsApp</a>
+      <a href="https://www.fiverr.com/s/DBN1R6D">💼 Fiverr</a>
+      <a href="https://facebook.com">📘 Facebook</a>
+      <a href="mailto:faithheroicgeneration@gmail.com">📧 Email Us</a>
+    </div>
+
+    <!-- Optional Google Map Embed -->
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31515.786363685526!2d3.36923365!3d6.5243793!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103bf5131b8f3e5f%3A0x5858b8b0eb3c72a4!2sLagos!5e0!3m2!1sen!2sng!4v1700000000000"
+      allowfullscreen=""
+      loading="lazy">
+    </iframe>
+  </div>
+
+  <footer>
+    <p>© 2025 Faith Heroic Generation | Empowering Lives Through Vision and Innovation</p>
+  </footer>
+</body>
+</html>

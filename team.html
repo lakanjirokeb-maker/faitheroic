@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Team - Faith Heroic Generation</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(120deg, #43cea2, #185a9d);
+      color: #fff;
+      animation: fadeIn 2s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    header {
+      text-align: center;
+      padding: 20px 0;
+      background: rgba(0, 0, 0, 0.3);
+    }
+
+    marquee {
+      color: #fff;
+      font-weight: bold;
+      font-size: 16px;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 8px 0;
+      border-top: 1px solid rgba(255,255,255,0.2);
+      border-bottom: 1px solid rgba(255,255,255,0.2);
+      animation: marqueeGlow 2s infinite alternate;
+    }
+
+    @keyframes marqueeGlow {
+      0% { text-shadow: 0 0 5px #fff; }
+      100% { text-shadow: 0 0 20px #00ffcc; }
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    .container {
+      width: 85%;
+      margin: 40px auto;
+      text-align: center;
+    }
+
+    h1 {
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 2.2em;
+      margin-bottom: 20px;
+    }
+
+    .intro {
+      max-width: 700px;
+      margin: 0 auto 40px;
+      font-size: 1.05em;
+      line-height: 1.6;
+    }
+
+    .team {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .member {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      width: 270px;
+      padding: 20px;
+      transition: all 0.5s ease;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      animation: slideUp 1s ease;
+    }
+
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .member:hover {
+      transform: scale(1.05);
+      background: rgba(255, 255, 255, 0.2);
+      box-shadow: 0 0 20px rgba(255,255,255,0.2);
+    }
+
+    .member img {
+      width: 100%;
+      height: 180px;
+      border-radius: 12px;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .member:hover img {
+      transform: scale(1.1);
+    }
+
+    .member h3 {
+      color: #ffd700;
+      margin: 15px 0 5px;
+    }
+
+    .member p {
+      font-size: 0.95em;
+      line-height: 1.6;
+    }
+
+    .social-links {
+      margin-top: 10px;
+    }
+
+    .social-links a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 8px;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    .social-links a:hover {
+      color: #00ffcc;
+      text-shadow: 0 0 10px #fff;
+    }
+
+    footer {
+      margin-top: 60px;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.4);
+      text-align: center;
+      font-size: 14px;
+    }
+
+    footer a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    footer a:hover {
+      color: #00ffcc;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <marquee>Meet the Visionaries Behind Faith Heroic Generation — Inspiring Change and Empowerment</marquee>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="team.html">Team</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h1>Our Amazing Team</h1>
+    <p class="intro">
+      Behind every great movement is a passionate team of dreamers, thinkers, and doers.  
+      At <strong>Faith Heroic Generation</strong>, our leaders and mentors are dedicated to shaping lives through creativity, innovation, and compassion.  
+      Meet the individuals who make this vision a reality.
+    </p>
+
+    <div class="team">
+      <!-- Team Member 1 -->
+      <div class="member">
+        <img src="jjjjj1.PNG" alt="Founder">
+        <h3>John Adewale</h3>
+        <p><strong>Founder & Visionary Leader</strong><br>
+          John is the heartbeat of FHG. His mission is to raise young leaders with strong faith, entrepreneurial courage, and a heart for service.
+        </p>
+        <div class="social-links">
+          <a href="#">🌐</a>
+          <a href="#">📘</a>
+          <a href="#">💬</a>
+        </div>
+      </div>
+
+      <!-- Team Member 2 -->
+      <div class="member">
+        <img src="wwww.jpg" alt="Digital Coach">
+        <h3>Jane Smith</h3>
+        <p><strong>Digital Skills Trainer</strong><br>
+          Jane specializes in web design, animation, and branding. She helps young creators turn digital skills into profitable opportunities.
+        </p>
+        <div class="social-links">
+          <a href="#">🌐</a>
+          <a href="#">📸</a>
+          <a href="#">💬</a>
+        </div>
+      </div>
+
+      <!-- Team Member 3 -->
+      <div class="member">
+        <img src="wwwww11.PNG" alt="Community Manager">
+        <h3>Michael Lee</h3>
+        <p><strong>Community Manager</strong><br>
+          Michael ensures that every member of FHG feels connected, supported, and empowered to reach their goals through mentorship and collaboration.
+        </p>
+        <div class="social-links">
+          <a href="#">🌐</a>
+          <a href="#">📘</a>
+          <a href="#">💬</a>
+        </div>
+      </div>
+
+      <!-- Team Member 4 -->
+      <div class="member">
+        <img src="team4.jpg" alt="Marketing Strategist">
+        <h3>Esther Bello</h3>
+        <p><strong>Marketing Strategist</strong><br>
+          Esther crafts FHG’s outreach programs, connecting our mission to schools, communities, and global audiences with creativity and heart.
+        </p>
+        <div class="social-links">
+          <a href="#">🌐</a>
+          <a href="#">📸</a>
+          <a href="#">💬</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Connect with us:</p>
+    <a href="https://wa.link/gvv3vd">WhatsApp</a> |
+    <a href="https://www.fiverr.com/s/DBN1R6D">Fiverr</a> |
+    <a href="https://facebook.com">Facebook</a>
+    <p>&copy; 2025 Faith Heroic Generation. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
